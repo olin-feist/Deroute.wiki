@@ -22,3 +22,4 @@ The output model/dictionary will be of the following format:
 .
 <word> <float16> <float16> ... <float16>
 ```
+This new form of the model is no longer compatible with FastText but can still be used with the Deroute custom dictionary.
