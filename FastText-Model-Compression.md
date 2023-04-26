@@ -1,1 +1,24 @@
-!
+Due to the distributed nature of Deroute the native CBOW or Skipgram models trained by FastText are too large to use, in order to use a FastText model they must be compressed. The FastText model is compressed by reducing the overall dictionary size, using 16 bit floats and deprecating the use of subword. The compression tool expects a .vec file with a format of:
+```bash
+<number of vectors> <dimensions>
+<word> <float> <float> ... <float>
+.
+.
+.
+<word> <float> <float> ... <float>
+```
+## Usage
+```bash
+./compress <path to .vec> <output path>
+```
+
+## Output format
+The output model/dictionary will be of the following format:
+```bash
+<number of vectors> <dimensions>
+<word> <float16> <float16> ... <float16>
+.
+.
+.
+<word> <float16> <float16> ... <float16>
+```
