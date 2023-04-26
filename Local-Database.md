@@ -1,3 +1,3 @@
 ## Searching Database
 
-## Embedding Dictiony
+## Embedding Dictionary
