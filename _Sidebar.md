@@ -4,4 +4,9 @@
 
 
 # Local Search Engine
-[Compressing FastText](https://github.com/olin-feist/Deroute/wiki/FastText-Model-Compression)
+[Compressing FastText](https://github.com/olin-feist/Deroute/wiki/FastText-Model-Compression)\
+[Local Database](https://github.com/olin-feist/Deroute/wiki/Local-Database)\
+[Website Parsing](https://github.com/olin-feist/Deroute/wiki/Website-Parsing)\
+[Embeddings](https://github.com/olin-feist/Deroute/wiki/Embeddings)\
+[Similarity Search](https://github.com/olin-feist/Deroute/wiki/Similarity-Search)\
+[Search Engine Controller](https://github.com/olin-feist/Deroute/wiki/Search-Engine-Controller)
