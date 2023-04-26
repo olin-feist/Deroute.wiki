@@ -4,6 +4,7 @@
 
 
 # Local Search Engine
+[Overview](https://github.com/olin-feist/Deroute/wiki/Local-Search-Engine)\
 [Compressing FastText](https://github.com/olin-feist/Deroute/wiki/FastText-Model-Compression)\
 [Local Database](https://github.com/olin-feist/Deroute/wiki/Local-Database)\
 [Website Parsing](https://github.com/olin-feist/Deroute/wiki/Website-Parsing)\
