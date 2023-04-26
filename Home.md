@@ -10,6 +10,10 @@ Dèroute is an open source, fully decentralized, P2P search engine that is easil
 ## Distributed Networking
 The distributed networking provides communication functionalities between the [Browser Extension](#Browser) and [Local Search Engine](#search). When a search request is recieved from the [Browser Extension](#Browser), it sent to the [Local Search Engine](#search) and the connected swarm of peers. Each peer that recieves the search request will propogate it to their peers and process it, returning any relevant website urls back to the original searcher.
 
+<a name="search"/> <a>
+## Local Search Engine
+The local search engine is responsible for the searching and storage of websites on a single user's machine. Using natural language processing and similarity search it will find results accurately and efficiently. Built using [FastText](https://github.com/facebookresearch/fastText/) and [FAISS](https://github.com/facebookresearch/faiss) the search engine is designed to be small and fast while still being able to yield relevant results. The search engine is primarily written in C++ with a high level controller written in Python. The external interface for the search engine works via a local http WSGI server.
+
 <a name="Browser"/> <a>
 ## Browser Extension
 ### Usage:
@@ -20,7 +24,4 @@ npm install
 - In Google Chrome, go to Extensions>Manage Extensions.
 - Make sure Developer Mode is on.
 - Click "Load Unpacked", then navigate to and select the `.\Extension\` folder.
-<a name="search"/> <a>
 
-## Local Search Engine
-The local search engine manages the searching and storage of websites on a single user's machine. The local search engine has three main functionalities: store a website, generate a representation for a query, and search a local database. The backend search engine runs on the local host on port 5000 and listens for requests via http.
