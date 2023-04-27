@@ -1,10 +1,10 @@
 To obtain accurate representations of websites, the relevant content is extracted by parsing the websites. This is done via the `parse_website.py` script, which removes HTML sections and removes [boiler plate content](https://en.wikipedia.org/wiki/Boilerplate_text). The parser works by first removing the following HTML tags:
-* header
-* math
-* annotation
-* mstyle
+* [header]
+* [math]
+* [annotation]
+* [mstyle]
 
-After the HTML parsing the website if further parsed via the library [jusText](https://github.com/miso-belica/jusText) which removes boiler plate content via a heuristic evaluation and [stopwords](https://github.com/olin-feist/Deroute/blob/main/Native/search/stoplists/English.txt).
+After the HTML parsing the website is further parsed via the library [jusText](https://github.com/miso-belica/jusText) which removes boiler plate content via a heuristic evaluation and [stopwords](https://github.com/olin-feist/Deroute/blob/main/Native/search/stoplists/English.txt).
 
 ### Example Output
 **url:** https://en.wikipedia.org/wiki/Curse_of_dimensionality 
