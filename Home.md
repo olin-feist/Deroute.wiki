@@ -12,7 +12,9 @@ The distributed networking provides communication functionalities between the [B
 
 <a name="search"/> <a>
 ## Local Search Engine
-The local search engine is responsible for the searching and storage of websites on a single user's machine. Using natural language processing and similarity search it will find results accurately and efficiently. Built using [FastText](https://github.com/facebookresearch/fastText/) and [FAISS](https://github.com/facebookresearch/faiss) the search engine is designed to be small and fast while still being able to yield relevant results. The search engine is primarily written in C++ with a high level controller written in Python. The external interface for the search engine works via a local http WSGI server.
+The local search engine is responsible for the searching and storage of websites on a single user's machine. Using natural language processing and similarity search it will find results accurately and efficiently. Built using [FastText](https://github.com/facebookresearch/fastText/) and [FAISS](https://github.com/facebookresearch/faiss) the search engine is designed to be small and fast while still being able to yield relevant results. The search engine is primarily written in C++ with a high level controller written in Python. The external interface for the search engine works via a local http WSGI server.\
+\
+The model used in the distribution to create document and query embeddings is a reduced form of the model [cc.en.300](https://fasttext.cc/docs/en/crawl-vectors.html) from E. Grave, P. Bojanowski, P. Gupta, A. Joulin, T. Mikolov, Learning Word Vectors for 157 Languages. The model was trained on [Common Crawl](https://commoncrawl.org/) and [Wikipedia](https://www.wikipedia.org/) using the CBOW model.
 
 <a name="Browser"/> <a>
 ## Browser Extension
