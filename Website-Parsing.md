@@ -1,4 +1,4 @@
-To obtain accurate representations of websites, the relevant content is extracted by parsing the websites. This is done via the `parse_website.py`, which removes HTML sections and removes [boiler plate content](https://en.wikipedia.org/wiki/Boilerplate_text). The parser works by first removing the following HTML tags:
+To obtain accurate representations of websites, the relevant content is extracted by parsing the websites. This is done via the `parse_website.py` script, which removes HTML sections and removes [boiler plate content](https://en.wikipedia.org/wiki/Boilerplate_text). The parser works by first removing the following HTML tags:
 * header
 * math
 * annotation
