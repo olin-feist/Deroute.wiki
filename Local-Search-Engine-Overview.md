@@ -7,11 +7,11 @@ The local search engine manages the searching and storage of websites on a singl
 The search engine runs on the local host on port 5000 and listens for requests via http. **For more detailed documentation of the search engine and how it works see the other pages in the Local search engine section of the wiki**.
 
 ### Embedding a Website:
-Takes the content of a website and produces a dense vector representation of the website
+Takes the content of a website and produces a dense vector representation of the website. The save this vector and its corresponding label locally.
 ![alt text](https://i.imgur.com/2Ya6U6I.png)
 
 ### Embedding a Query:
-Give a search query will great a dense vector of the query
+Given a search query will create a dense vector representation of the query.
 ![alt text](https://i.imgur.com/Ph37KYw.png)
 
 ### Nearest Neighbor Searching:
