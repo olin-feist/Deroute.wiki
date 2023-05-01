@@ -1,8 +1,8 @@
 [Home](https://github.com/olin-feist/Deroute/wiki)
 
 # Distributed Networking
-[Swarm](https://github.com/olin-feist/Deroute/wiki/Swarm)
-[Search Request](https://github.com/olin-feist/Deroute/wiki/Search-Request)
+[Swarm](https://github.com/olin-feist/Deroute/wiki/Swarm)\
+[Search Request](https://github.com/olin-feist/Deroute/wiki/Search-Request)\
 [Search Response](https://github.com/olin-feist/Deroute/wiki/Search-Response)
 
 # Local Search Engine
