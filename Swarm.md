@@ -1,0 +1,3 @@
+The distributed networking is built ontop of [Hyperswarm](https://github.com/holepunchto/hyperswarm), a distributed networking stack for connecting peers. The current implementation uses the 'serverless' approach to swarm peers around a common topic. 
+
+The common topic for Deroute is hardcoded to `e3cd816e9dd448a50ec7f89865e5399fadb7d41657baf9dac2c29c9cf734c790`. Changing the topic key in [peer.mjs](https://github.com/olin-feist/Deroute/blob/main/Native/Holepunch/src/peer.mjs) will move you to a separate swarm (it's not private, anyone with the topic key can connect to it). 
