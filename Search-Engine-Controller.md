@@ -1,3 +1,4 @@
+To interact with the local search engine and use its 3 main functions you send requests via HTTP. The local search engine runs on the local port 5000 and expect request for each of the functions in the following formats documented below.
 ### Embedding a Website:
 #### POST request URL
 ``` shell
