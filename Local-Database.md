@@ -1,7 +1,8 @@
 Deroute uses two local databases, **searching database** and **embedding dictionary** (_model_). An important distinction between the searching and embedding databases is that search uses 32 bit floats while the embedding dictionary uses 16 bit floats for reduced memory. 
 ## Searching Database
+### On Disk Database:
 The searching database consists of two files vectors.bin and urls.bin (names can vary). The vectors.bin contains all of the vectors saved for searching and urls.bin contains the 1-1 mapping of vectors to a url (label).
-### vectors.bin format:
+#### vectors.bin format:
 ```bash
 <number of vectors> <dimensions>
 <float> <float> ... <float>
@@ -10,7 +11,7 @@ The searching database consists of two files vectors.bin and urls.bin (names can
 .
 <float> <float> ... <float>
 ```
-### urls.bin format:
+#### urls.bin format:
 ```bash
 <url>
 .
