@@ -3,8 +3,8 @@ Dèroute is an open source, fully decentralized, P2P search engine that is easil
 
 ## Table Of Contents
 * [Distributed Networking](#Distributed)
-* [Browser Extension](#Browser)
 * [Local Search Engine](#search)
+* [Browser Extension](#Browser)
 
 <a name="Distributed"/> <a>
 ## Distributed Networking
