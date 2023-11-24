@@ -45,7 +45,7 @@ class URLVectorIndex{
 };
 ```
 ## Embedding Dictionary
-In order to convert words to vectors the search engine uses a `Dictionary` to map the words to their corresponding representation. A variant of the Fowler–Noll–Vo hash function is used to index words. The on disk storage of the dictionary is discussed in the [compressing FastText](https://github.com/olin-feist/Deroute/wiki/Embedding-Model-Compression) section.
+In order to convert words to vectors the search engine uses a `Dictionary` to map the words to their corresponding representation. A variant of the Fowler–Noll–Vo hash function is used to index words. The on disk storage of the dictionary is discussed in the [compressing model](https://github.com/olin-feist/Deroute/wiki/Embedding-Model-Compression) section.
 ```cpp
 class Dictionary{
     private:
